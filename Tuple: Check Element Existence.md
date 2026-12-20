@@ -10,13 +10,18 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-x = ('p', 'y', 't', 'h', 'o', 'n', 5, 8, 12)
-print("'n' in tuple:", 'n' in x)
-print("8 in tuple:", 8 in x)
+```py
+x = ('p', 'y', 't', 'h', 'o', 'n', 3, 8)
+
+print('n' in x)
+print(8 in x)
+```
 
 ## Output
-<img width="1061" height="435" alt="image" src="https://github.com/user-attachments/assets/55d336ed-8b63-4831-a65a-a473dfa0e65c" />
-
+```
+True
+True
+```
 
 ## Result
 The Output is Executed Successfully.
